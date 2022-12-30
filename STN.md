@@ -9,8 +9,8 @@ Allows connection of an external inventories to the STN
 ### STN Terminal ![term](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/stn/terminal.png?raw=true)
 Allows access to the STN by the player
 
-### STN Importer ![import](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/stn/import.png?raw=true)
+### STN Importer ![import](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/stn/importer.png?raw=true)
 Imports items from the outside. Items can be restricted
 
-### STN Exporter ![export](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures//stn/export.png?raw=true)
+### STN Exporter ![export](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/stn/export.png?raw=true)
 Imports items from the outside. Items must be specified
