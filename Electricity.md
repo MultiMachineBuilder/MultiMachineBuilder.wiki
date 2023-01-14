@@ -4,7 +4,8 @@
 3. Make sure to always supply sufficient fuel to a generator
 
 ## Generator farm
-![generator farm: at upper-left corner, from top to down: MV turbogenerator, upwards-pointing item extraction pipe, item collector at 1500 ticks. At lower right corner 8 x 8 array of trees. A player can also be seen just above third and fourth ow of trees.](https://user-images.githubusercontent.com/37037712/212476030-82041063-5991-42e7-b6fc-97406487c7bf.PNG)
+![Mini generator farm: Starting at upper left corner, in 4*4 grid: 4*4 item collector, rightwards item mover, MV turbogenerator, 13 trees](https://user-images.githubusercontent.com/37037712/212483811-065f9ffa-87b0-4836-a191-b473809ee28f.PNG)
+
 
 Materials needed:
 * 1 generator
