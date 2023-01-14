@@ -4,7 +4,7 @@
 3. Make sure to always supply sufficient fuel to a generator
 
 ## Generator farm
-![at upper-left corner, from top to down: MV turbogenerator, upwards-pointing item extraction pipe, item collector at 1500 ticks. At lower right corner 8 x 8 array of trees](generator farm.PNG)
+![at upper-left corner, from top to down: MV turbogenerator, upwards-pointing item extraction pipe, item collector at 1500 ticks. At lower right corner 8 x 8 array of trees](https://raw.githubusercontent.com/MultiMachineBuilder/MultiMachineBuilder.wiki/generator farm.PNG)
 Materials needed:
 * 1 generator
 * at least 1 tree
