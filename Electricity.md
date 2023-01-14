@@ -14,7 +14,7 @@ Materials needed:
     * 1 item extraction pipe
     * 1 modular chest with a valid core, single item import module and single item extraction module
     * 1 STN framework, single item import module and single item extraction module set to logs
-
+1. 
 
 ## Diagnostic machines
 ### Infinite Generator ![[∞]](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/infinity.png?raw=true)
