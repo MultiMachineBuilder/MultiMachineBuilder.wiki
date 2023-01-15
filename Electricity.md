@@ -16,7 +16,7 @@ Materials needed:
     * 1 modular chest with a valid core, single item import module and single item extraction module
     * 1 STN framework, single item import module and single item extraction module set to logs
 1. Place generator at the top left corner
-2. Place your item mover below the generator
+2. Place your item mover between the generator and the item collector
 3. Place the dropped item extractor below the item mover
 4. Configure the dropped item extractor to cover all trees
 
