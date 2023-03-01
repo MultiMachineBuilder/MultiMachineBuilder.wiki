@@ -22,5 +22,5 @@ This tutorial explains how to write a mod.
 3. Add blocks:
  * 0.3 and 0.2: `mmb.WORLD.tileworld.block.Block` and `mmb.WORLD.DrawerTexture`
  * 0.4 : `mmb.WORLD.block.BlockType` and `mmb.WORLD.BlockDrawer`'s `ofColor()` and `ofImage()`
- * 0.5 : `mmb.world.block.BlockType` and `mmb.graphics.texture.BlockDrawer`
+ * 0.5 : `mmb.engine.block.BlockType` and `mmb.engine.texture.BlockDrawer`
 4. Feel free to add your wildest imagination to your content. But don't create anything which is shocking, disturbing, violent, or sexual.
