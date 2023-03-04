@@ -24,6 +24,7 @@ Huge jitter, total loss of control
 #### 13 - 15 units
 Enormous jitter, quick loss of health and death
 #### > 15 units
+
 Instant death
 ### ![full beer](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/alcohol/beer.png?raw=true) Beer
 Contains 1.5 units of alcohol
