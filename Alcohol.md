@@ -25,7 +25,7 @@ Huge jitter, total loss of control
 Enormous jitter, quick loss of health and death
 #### > 15 units
 Instant death
-### ![full beer](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/alchol/beer.png? Beer
+### ![full beer](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/alcohol/beer.png?raw=true) Beer
 Contains 1.5 units of alcohol
 
 ### English translation of a warning on beer ads in Poland
