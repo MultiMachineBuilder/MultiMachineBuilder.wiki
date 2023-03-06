@@ -4,7 +4,7 @@ These pipes extract items
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/imover.png?raw=true) Item Mover - extract items from behind and insert them in front
 
 ### Item transport only
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pipe%elbow.png?raw=true) Straight Item Pipe - allows items to travel in a straight line
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pipe%straight.png?raw=true) Straight Item Pipe - allows items to travel in a straight line
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pipe%20elbow.png?raw=true) Bend Item Pipe - allows items to take a turn
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pipe%20bridged.png?raw=true) Crossover Item Pipe - allows two item streams to cross each other
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pipe%20biturn.png?raw=true) Bend Item Pipe - allows two item streams to take a turn
