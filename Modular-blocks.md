@@ -41,11 +41,11 @@ Blocks all I/O
 8. black - 4096 m³
 9. gray - 16384 m³
 ### Types
-#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/drawer.png?raw=true) Drawer Chest Core
+#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/chest_drawer.png?raw=true) Drawer Chest Core
 Stores a single, large stack of one type of an item. The volume is twice the volume given by the color table
-#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/drawer.png?raw=true) Unique Chest Core
+#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/chest_unique.png?raw=true) Unique Chest Core
 Stores only one item per type. The volume is twice the volume given by the color table
-#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/drawer.png?raw=true) Basic Chest Core
+#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/chest_std.png?raw=true) Basic Chest Core
 Stores a pool of mutiple item types. The volume is given by the color table
-#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/drawer.png?raw=true) Single Item Chest Core
+#### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/chest_single.png?raw=true) Single Item Chest Core
 Stores only one item. The volume is 2m³, and there is only one variant
