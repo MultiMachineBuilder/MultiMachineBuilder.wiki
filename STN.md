@@ -4,6 +4,7 @@ Store items using STN.
 Allows connection of modules to access the network, and connection of a chesst core to add storage capabilities to the network.
 The core accepts any chest core and is used as any other STN attached storage.
 The sides accept any basic module, and exhibit their behavior.
+For  more information on modular blocks, see [here](https://github.com/MultiMachineBuilder/MultiMachineBuilder/wiki/Modular-blocks)
 
 ### STN Storage Connector ![scn](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/stn/storage.png?raw=true)
 Allows connection of an external inventories to the STN

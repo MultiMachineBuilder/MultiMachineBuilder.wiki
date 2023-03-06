@@ -1,0 +1,1 @@
+Modular blocks are highly configurable, and accept standard modules.
