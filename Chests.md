@@ -16,4 +16,4 @@ Basic chests come in 9 sizes:
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/hopper.png?raw=true) Hopper-Sucker - insert its contents into  a block in the front AND extracts items from its back
 
 ### Modular chest
-![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/chest_body.png.png?raw=true)A highly configurable chest, taking up to 4 modules. For more informaation, see [here](https://github.com/MultiMachineBuilder/MultiMachineBuilder/wiki/Modular-blocks)
+![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/modules/chest_body.png?raw=true) Modular Chest - A highly configurable chest, taking up to 4 modules. For more information, see [here](https://github.com/MultiMachineBuilder/MultiMachineBuilder/wiki/Modular-blocks)
