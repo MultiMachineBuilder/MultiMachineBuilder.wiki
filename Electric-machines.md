@@ -13,11 +13,11 @@ Consumes constant electrical power. Used to test generators.
 Burns coal and/or wood to generate electricity.
 
 ## Wires
-![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/tiny wire.png?raw=true)
-![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/small wire.png?raw=true)
-![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/medium wire.png?raw=true)
-![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/large wire.png?raw=true)
-![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/huge wire.png?raw=true)
+![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/tiny%20wire.png?raw=true)
+![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/small%20wire.png?raw=true)
+![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/medium%20wire.png?raw=true)
+![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/large%20wire.png?raw=true)
+![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/power/huge%20wire.png?raw=true)
 Transports electricity to machines.
 Connect to both a source and a load to use electricity
 
@@ -29,10 +29,10 @@ These take items, and according to an appropriate recipe they produce crafting i
 * Uncatalyzed machines do not take a catalyst and run only a single recipe for a particular combination of items.
 * Catalyzed machines take a catalyst, and choose an appropriate recipe out of many with the same inputs
 ### Single-item, uncatalyzed
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/cluster mill.png?raw=true) Cluster Mill - Mills nuggets, fragments and ingots into foils, sheets and panels respectively
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/cluster%20mill.png?raw=true) Cluster Mill - Mills nuggets, fragments and ingots into foils, sheets and panels respectively
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/electrosmelter.png?raw=true) Furnace - Smelts ores and dusts into materials
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/wiremill.png?raw=true) Splitter - 
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/wiremill.png?raw=true) Quarry - Produces materials from resource beds and stone
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/splitter.png?raw=true) Splitter - 
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/quarry.png?raw=true) Quarry - Produces materials from resource beds and stone
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pulverizer.png?raw=true) Crusher - Mills nuggets, fragments, ingots and clusters into wire
 
 ### Single-item, catalyzed
@@ -43,12 +43,12 @@ These take items, and according to an appropriate recipe they produce crafting i
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/splicer.png?raw=true) Splicer - Combines fine materials into coarse materials
 
 ### Multi-item, uncatalyzed
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/wiremill.png?raw=true) Alloy Smelter - Combines two or more metals
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/wiremill.png?raw=true) Brewery - Produces beer
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/wiremill.png?raw=true) Sinterer - Produces sintered carbides
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/alloyer.png?raw=true) Alloy Smelter - Combines two or more metals
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/brewery.png?raw=true) Brewery - Produces beer
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/sinterer.png?raw=true) Sinterer - Produces sintered carbides
 
 ### Multi-item, catalyzed
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/wiremill.png?raw=true) Machine Assembler - Builds advanced machines and components from parts and materials
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/machinemaker.png?raw=true) Machine Assembler - Builds advanced machines and components from parts and materials
 
 ## Storage
 ### ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/battery.png?raw=true) Block Battery
