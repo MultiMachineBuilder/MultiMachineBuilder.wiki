@@ -31,7 +31,7 @@ These take items, and according to an appropriate recipe they produce crafting i
 ### Single-item, uncatalyzed
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/cluster%20mill.png?raw=true) Cluster Mill - Mills nuggets, fragments and ingots into foils, sheets and panels respectively
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/electrosmelter.png?raw=true) Furnace - Smelts ores and dusts into materials
-* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/splitter.png?raw=true) Splitter - 
+* ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/splitter.png?raw=true) Splitter - Splits coarse materials into fine materials
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/quarry.png?raw=true) Quarry - Produces materials from resource beds and stone
 * ![](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/pulverizer.png?raw=true) Crusher - Mills nuggets, fragments, ingots and clusters into wire
 
