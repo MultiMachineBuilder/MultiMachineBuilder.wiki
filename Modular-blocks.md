@@ -1,4 +1,4 @@
-Modular blocks are highly configurable, and accept standard modules.
+Modular blocks are highly configurable, and accept modules.
 Each modular block may have a hole in the center, which accepts modular block cores. They vary between blocks.
 Each modular block may also have up to 4 cutouts, which accept standard modules unless otherwise noted.
 
