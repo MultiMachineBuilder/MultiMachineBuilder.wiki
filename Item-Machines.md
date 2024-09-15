@@ -27,4 +27,14 @@ Available variants:
 ### Trash Can ![trash](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/trash.png?raw=true)
 Destroys any incoming items. Useful with Timed Ingredient Packet Dispatchers and autocrafting systems.
 
+### Item Mover ![item mover](https://github.com/MultiMachineBuilder/MultiMachineBuilder/blob/master/textures/machine/imover.png?raw=true)
+Extracts items from the red arrow side and sends them to the opposite side
+
+### Dropped Item Collector ![image](https://github.com/user-attachments/assets/74e5326e-d970-482b-9cd7-390197b4999e)
+Picks items up. Range configurable with "Configure dropped item extractors" tool.
+* Player: The player's inventory. Items can be moved there.
+* Collection period in ticks: Time between collections in ticks
+* Inventory: The item collector's contents
+
+
 # Data items
